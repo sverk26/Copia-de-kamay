@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamay Makikuna - La esencia del Perú en cada pieza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .peruvian-pattern {
+            background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC4xIj48cGF0aCBkPSJNMzYgMzRjMC0yLjIgMS44LTQgNC00czQgMS44IDQgNC0xLjggNC00IDQtNC0xLjgtNC00eiIvPjwvZz48L2c+PC9zdmc+');
+        }
+        .artisan-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .artisan-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .cultural-border {
+            border-bottom: 3px solid #e53e3e;
+            width: 60px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <nav class="bg-gradient-to-r from-red-800 to-red-900 shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-gradient-to-r from-yellow-400 to-red-500 rounded-full flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">K</span>
+                    </div>
+                    <span class="ml-3 text-xl font-bold text-white">Kamay Makikuna</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-white hover:text-yellow-200 transition-colors">Inicio</a>
+                    <a href="#artesanos" class="text-white hover:text-yellow-200 transition-colors">Artesanos</a>
+                    <a href="#productos" class="text-white hover:text-yellow-200 transition-colors">Productos</a>
+                    <a href="#mision" class="text-white hover:text-yellow-200 transition-colors">Misión</a>
+                    <a href="#vision" class="text-white hover:text-yellow-200 transition-colors">Visión</a>
+                    <a href="#modelos-negocio" class="text-white hover:text-yellow-200 transition-colors">Modelos de Negocio</a>
+                    <a href="#ingresos-sostenibles" class="text-white hover:text-yellow-200 transition-colors">Ingresos</a>
+                    <a href="#compromiso" class="text-white hover:text-yellow-200 transition-colors">Compromiso</a>
+                    <a href="#contacto" class="text-white hover:text-yellow-200 transition-colors">Contacto</a>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-white">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-gradient-to-r from-red-800 to-red-900 shadow-lg fixed w-full z-40 mt-16">
+        <div class="px-4 py-6 space-y-4">
+            <a href="#inicio" class="block text-white hover:text-yellow-200">Inicio</a>
+            <a href="#artesanos" class="block text-white hover:text-yellow-200">Artesanos</a>
+            <a href="#productos" class="block text-white hover:text-yellow-200">Productos</a>
+            <a href="#mision" class="block text-white hover:text-yellow-200">Misión</a>
+            <a href="#vision" class="block text-white hover:text-yellow-200">Visión</a>
+            <a href="#modelos-negocio" class="block text-white hover:text-yellow-200">Modelos de Negocio</a>
+            <a href="#ingresos-sostenibles" class="block text-white hover:text-yellow-200">Ingresos</a>
+            <a href="#compromiso" class="block text-white hover:text-yellow-200">Compromiso</a>
+            <a href="#contacto" class="block text-white hover:text-yellow-200">Contacto</a>
+        </div>
+    </div>
+
+    <section id="inicio" class="hero-gradient text-white pt-24 pb-20 peruvian-pattern">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6"><span class="text-red-600">La esencia del Perú</span> <span class="text-yellow-400">en cada pieza</span></h1>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="productos.html" class="bg-white text-red-600 border-2 border-white hover:bg-red-600 hover:text-white px-8 py-3 rounded-full font-semibold transition-				colors">
+                            Descubrir Productos
+                        </a>
+                        <a href="about1.html" class="bg-white text-red-600 border-2 border-white hover:bg-red-600 hover:text-white px-8 py-3 rounded-full font-semibold transition-colors">
+                            Conoce Nuestra Historia
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/64577dc0-b70c-43ae-bab8-20c6056043e6.png" alt="Colorful Peruvian textiles and handmade crafts displayed in traditional market setting with vibrant patterns and cultural significance" class="rounded-2xl shadow-2xl">
+                    <div class="absolute -bottom-4 -left-4 w-24 h-24 bg-yellow-400 rounded-full opacity-20"></div>
+                    <div class="absolute -top-4 -right-4 w-16 h-16 bg-red-500 rounded-full opacity-20"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-red-600 mb-2">500+</div>
+                    <div class="text-gray-600">Artesanos Apoyados</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-yellow-500 mb-2">2,000+</div>
+                    <div class="text-gray-600">Productos Únicos</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-green-600 mb-2">85%</div>
+                    <div class="text-gray-600">Ingreso para Artesanos</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-purple-600 mb-2">30+</div>
+                    <div class="text-gray-600">Comunidades Impactadas</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mision" class="bg-gray-100 py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Nuestra Misión</h2>
+                <div class="cultural-border mx-auto"></div>
+            </div>
+            
+            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                <div class="max-w-4xl mx-auto text-center">
+                    <p class="text-xl text-gray-700 leading-relaxed">
+                        Conectar a artesanos peruanos con compradores nacionales e internacionales a través de una plataforma digital que promueva el comercio justo, la inclusión social y la preservación cultural, fomentando el desarrollo económico local y fortaleciendo la identidad peruana.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="vision" class="bg-gray-100 py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Nuestra Visión</h2>
+                <div class="cultural-border mx-auto"></div>
+            </div>
+            
+            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                <div class="max-w-4xl mx-auto text-center">
+                    <p class="text-xl text-gray-700 leading-relaxed">
+                        Ser la plataforma digital que conecta a artesanos peruanos con el mundo, promoviendo el comercio justo y la inclusión social. Fomentar la preservación de técnicas ancestrales y la identidad cultural, mientras generamos un impacto positivo en las comunidades locales.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="modelos-negocio" class="bg-white py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Modelos de Negocio Diversificados</h2>
+                <div class="cultural-border mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Diversificamos nuestras fuentes de ingreso para maximizar el impacto social.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-2">Publicidad y Patrocinios</h3>
+                    <p class="text-gray-600 text-sm">Espacios publicitarios para marcas alineadas con comercio justo y cultura peruana.</p>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-2">Suscripción Premium</h3>
+                    <p class="text-gray-600 text-sm">Acceso exclusivo a productos, descuentos y contenido especial.</p>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-2">Talleres Online</h3>
+                    <p class="text-gray-600 text-sm">Artesanos enseñan sus técnicas ancestrales a través de clases virtuales.</p>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-2">Eventos Virtuales</h3>
+                    <p class="text-gray-600 text-sm">Ferias y exhibiciones virtuales con acceso premium.</p>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-2">Merchandising Exclusivo</h3>
+                    <p class="text-gray-600 text-sm">Productos de marca propia que representan la cultura peruana.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ingresos-sostenibles" class="bg-white py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Modelos de Ingreso Sostenible</h2>
+                <div class="cultural-border mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Diversificamos nuestras fuentes de ingreso para maximizar el impacto social.</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-red-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shopping-cart text-2xl text-red-600"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Comisiones por Venta</h3>
+                    <p class="text-gray-600 text-sm">10-20% sobre ventas directas</p>
+                </div>
+
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-ad text-2xl text-yellow-600"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Publicidad</h3>
+                    <p class="text-gray-600 text-sm">Espacios para marcas aliadas</p>
+                </div>
+
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-graduation-cap text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Talleres</h3>
+                    <p class="text-gray-600 text-sm">Cursos de artesanía tradicional</p>
+                </div>
+
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-crown text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Suscripciones</h3>
+                    <p class="text-gray-600 text-sm">Acceso premium a contenido</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="artesanos" class="bg-gray-50 py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Nuestros Artesanos</h2>
+                <div class="cultural-border mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Conoce las manos talentosas que dan vida a cada pieza con tradición, pasión y dedicación.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="artisan-card bg-white rounded-2xl p-6 shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/04a063e8-ae1a-4164-8f76-e6c41a26c456.png" alt="Elder Quechua woman weaving traditional textiles with intricate patterns using ancient techniques in the Andes mountains" class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">María Quispe</h3>
+                    <p class="text-red-600 mb-3">Tejedora Ancestral - Cusco</p>
+                    <p class="text-gray-600 mb-4">35 años preservando las técnicas de tejido incaico con lana de alpaca.</p>
+                    <div class="flex items-center">
+                        <div class="w-6 h-6 bg-yellow-400 rounded-full mr-2"></div>
+                        <span class="text-sm text-gray-500">Especialista en textiles</span>
+                    </div>
+                </div>
+
+                <div class="artisan-card bg-white rounded-2xl p-6 shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/36fa7e5b-35b3-42ee-bbac-f80da143c526.png" alt="Skilled artisan crafting silver filigree jewelry with traditional Peruvian motifs in a sunlit workshop in Lima" class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Carlos Mendoza</h3>
+                    <p class="text-red-600 mb-3">Platero - Lima</p>
+                    <p class="text-gray-600 mb-4">Maestro en filigrana de plata con diseños que cuentan historias precolombinas.</p>
+                    <div class="flex items-center">
+                        <div class="w-6 h-6 bg-red-500 rounded-full mr-2"></div>
+                        <span class="text-sm text-gray-500">Arte en plata</span>
+                    </div>
+                </div>
+
+                <div class="artisan-card bg-white rounded-2xl p-6 shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/68354533-169c-47f4-9346-ba94b55cab6f.png" alt="Young artisan painting vibrant retablos ayacuchanos depicting traditional Peruvian festivals and daily life scenes" class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Lucía Huamán</h3>
+                    <p class="text-red-600 mb-3">Pintora - Ayacucho</p>
+                    <p class="text-gray-600 mb-4">Creadora de retablos ayacuchanos que narran nuestra cultura y tradiciones.</p>
+                    <div class="flex items-center">
+                        <div class="w-6 h-6 bg-green-500 rounded-full mr-2"></div>
+                        <span class="text-sm text-gray-500">Arte popular</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="productos" class="bg-white py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Productos Destacados</h2>
+                <div class="cultural-border mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Cada pieza cuenta una historia y lleva consigo el alma de nuestras tradiciones.</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="group">
+                    <div class="bg-gray-100 rounded-2xl p-4 h-64 overflow-hidden relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b71c6c0c-c54b-47eb-92ae-da7d60399481.png" alt="Vibrant handwoven alpaca wool textiles with geometric patterns in traditional Peruvian colors of red, yellow, and black" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                        <div class="absolute top-4 right-4 bg-red-600 text-white px-3 py-1 rounded-full text-sm">
+                            Popular
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-semibold mt-4">Textiles Andinos</h3>
+                    <p class="text-red-600 font-semibold">S/ 120.00</p>
+                </div>
+
+                <div class="group">
+                    <div class="bg-gray-100 rounded-2xl p-4 h-64 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cbe1ba27-9142-46ed-b2f0-ba80d3d96134.png" alt="Intricate silver filigree earrings with pre-Columbian motifs featuring sun and moon symbols in traditional Peruvian design" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-lg font-semibold mt-4">Platería Filigrana</h3>
+                    <p class="text-red-600 font-semibold">S/ 85.00</p>
+                </div>
+
+                <div class="group">
+                    <div class="bg-gray-100 rounded-2xl p-4 h-64 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8f8811b6-5d25-4870-8315-44f23f601c13.png" alt="Colorful retablo ayacuchano wooden box depicting traditional Peruvian festival scenes with miniature figures and bright paint" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-lg font-semibold mt-4">Retablos Ayacuchanos</h3>
+                    <p class="text-red-600 font-semibold">S/ 150.00</p>
+                </div>
+
+                <div class="group">
+                    <div class="bg-gray-100 rounded-2xl p-4 h-64 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/692d1ce3-772a-4055-89a9-6a8db7ff7e98.png" alt="Handcrafted ceramic pottery with traditional Peruvian designs featuring geometric patterns and earth tone colors" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-lg font-semibold mt-4">Cerámica Tradicional</h3>
+                    <p class="text-red-600 font-semibold">S/ 95.00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="compromiso" class="bg-gradient-to-r from-red-600 to-purple-700 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Nuestro Compromiso Social</h2>
+                <div class="cultural-border mx-auto border-white"></div>
+                <p class="opacity-90 mt-4 max-w-2xl mx-auto">Trabajamos por un comercio más justo y una preservación cultural activa.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="bg-white bg-opacity-10 rounded-2xl p-8 mb-6">
+                        <h3 class="text-2xl font-semibold mb-4">Distribución Justa</h3>
+                        <p class="opacity-90 mb-4">Garantizamos que entre el 80-90% del precio final sea destinado directamente a los artesanos y sus comunidades.</p>
+                        <div class="w-full bg-gray-300 bg-opacity-30 rounded-full h-3">
+                            <div class="bg-yellow-400 h-3 rounded-full w-[85%]"></div>
+                        </div>
+                        <div class="flex justify-between text-sm mt-2">
+                            <span>0%</span>
+                            <span>85% para artesanos</span>
+                            <span>100%</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-white bg-opacity-10 rounded-2xl p-6 text-center">
+                            <i class="fas fa-hands-helping text-3xl mb-3 text-yellow-400"></i>
+                            <h4 class="font-semibold mb-2">Inclusión</h4>
+                            <p class="text-sm opacity-90">Personas con capacidades diferentes</p>
+                        </div>
+                        <div class="bg-white bg-opacity-10 rounded-2xl p-6 text-center">
+                            <i class="fas fa-seedling text-3xl mb-3 text-green-400"></i>
+                            <h4 class="font-semibold mb-2">Sostenibilidad</h4>
+                            <p class="text-sm opacity-90">Materiales eco-amigables</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b180fcde-1388-40c2-8770-0c47f9981533.png" alt="Community gathering of Peruvian artisans sharing techniques and celebrating cultural heritage in a vibrant outdoor market setting" class="rounded-2xl shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="bg-gray-50 py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Conectemos</h2>
+                <div class="cultural-border mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">¿Eres artesano o quieres apoyar nuestra causa? Escríbenos.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 mb-2">Nombre completo</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-red-500">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2">Correo electrónico</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-red-500">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2">Mensaje</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-red-500"></textarea>
+                        </div>
+                        <button class="w-full bg-red-600 hover:bg-red-700 text-white py-3 rounded-2xl font-semibold transition-colors">
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-4">Información de Contacto</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center">
+                                <i class="fas fa-map-marker-alt text-red-600 mr-3"></i>
+                                <span class="text-gray-600">Lima - Perú</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-phone text-red-600 mr-3"></i>
+                                <span class="text-gray-600">+51 986 009 904</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-envelope text-red-600 mr-3"></i>
+                                <span class="text-gray-600">info@kamaymakikuna.com.pe</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-4">Síguenos</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-12 h-12 bg-red-600 text-white rounded-full flex items-center justify-center hover:bg-red-700 transition-colors">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-red-600 text-white rounded-full flex items-center justify-center hover:bg-red-700 transition-colors">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-red-600 text-white rounded-full flex items-center justify-center hover:bg-red-700 transition-colors">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Kamay Makikuna</h4>
+                    <p class="text-gray-400">Conectando artesanos peruanos con el mundo a través del comercio justo.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Atención al cliente</h4>
+                    <ul class="text-gray-400 space-y-2">
+                        <li>• Política de devolución y reembolso</li>
+                        <li>• Política de propiedad intelectual</li>
+                        <li>• Política de envíos</li>
+                        <li>• Reportar actividad sospechosa</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Ayuda</h4>
+                    <ul class="text-gray-400 space-y-2">
+                        <li>• Centro de ayuda y preguntas frecuentes</li>
+                        <li>• Centro de seguridad</li>
+                        <li>• Protección de compras de Kamay Makikuna</li>
+                        <li>• Asóciate a Kamay Makikuna</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2025 Kamay Makikuna - Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const menu = document.getElementById('mobile-menu');
+            const toggle = document.getElementById('menu-toggle');
+            
+            if (!menu.contains(event.target) && !toggle.contains(event.target) && !menu.classList.contains('hidden')) {
+                menu.classList.add('hidden');
+            }
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // Add animation on scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.artisan-card, .group');
+            elements.forEach(element => {
+                const position = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.3;
+                
+                if (position < screenPosition) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+
+        // Initialize animations
+        document.querySelectorAll('.artisan-card, .group').forEach(element => {
+            element.style.opacity = '0';
+            element.style.transform = 'translateY(20px)';
+            element.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        });
+
+        window.addEventListener('scroll', animateOnScroll);
+        // Initial check
+        animateOnScroll();
+    </script>
+</body>
+</html>
